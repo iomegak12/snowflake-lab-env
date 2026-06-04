@@ -1,0 +1,81 @@
+# ---------------------------------------------------------------------------
+# Snowflake Training Lab — .gitignore
+# ---------------------------------------------------------------------------
+
+# Logs & transcripts produced by the setup script / PowerShell
+*.log
+*.transcript
+transcripts/
+logs/
+
+# Local environment / secrets — NEVER commit credentials
+*.env
+.env
+.env.*
+config.toml
+connections.toml
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+secrets/
+credentials/
+*.snowsql/
+
+# Snowflake / snow CLI local config
+.snowflake/
+.snowsql/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.python-version
+pip-log.txt
+pip-wheel-metadata/
+
+# dbt
+target/
+dbt_packages/
+dbt_modules/
+logs/
+.user.yml
+
+# Docker
+docker-compose.override.yml
+.docker/
+
+# Java / JDK build artifacts
+*.class
+*.jar
+!gradle/wrapper/*.jar
+.gradle/
+
+# Editor / IDE
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*~
+
+# OS cruft
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+*.tmp
+*.temp
+
+# Windows installer leftovers
+*.msi
+*.exe
+!Setup-SnowflakeTrainingLab.ps1
